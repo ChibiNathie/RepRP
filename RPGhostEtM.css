@@ -8,8 +8,8 @@
 .RPGhostR1 {
   background:var(--Gradient1);
   border-radius:20px;
-  border-right:3px solid var(--SColo);
-  border-left:3px solid var(--MColo);
+  border-right:3px solid var(--SColor);
+  border-left:3px solid var(--MColor);
   height:80px;
   margin-top:20px;
 }
@@ -25,7 +25,7 @@
   object-fit:cover;
   object-position:center;
   border-radius:5px;
-  border:2px solid var(--MColo);
+  border:2px solid var(--MColor);
   margin-top:-12px;
   transition:1000ms;
 }
@@ -60,7 +60,7 @@
 }
 
 .RPGhostFt1 {
-  background:var(--MColo);
+  background:var(--MColor);
   padding:5px;
   border-radius:5px;
   font-size:10px;
@@ -76,7 +76,7 @@
 }
 
 .RPGhostFt2 {
-  background:var(--SColo);
+  background:var(--SColor);
   padding:5px;
   border-radius:5px;
   font-size:10px;
