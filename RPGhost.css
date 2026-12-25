@@ -1,6 +1,6 @@
 :root {
   --Gradient1: linear-gradient(to left, var(--Colo1), var(--Colo2));
-  --fontSub:"Advent Pro", sans-serif;
+  --fontS1:"Advent Pro", sans-serif;
 }
 
 
@@ -100,7 +100,7 @@
   margin-bottom:10px;
   font-size:24px;
   font-weight:600;
-  font-family:var(--fontSub);
+  font-family:var(--fontS1);
 }
 
 .RPGhostRP {
