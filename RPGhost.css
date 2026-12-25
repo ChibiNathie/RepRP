@@ -1,0 +1,137 @@
+:root {
+  --Colo1:#d3ad50;
+  --Colo2:#36476f;
+  --Gradient1: linear-gradient(to left, var(--Colo1), var(--Colo2));
+  --Bl:#000;
+  --Wh:#fff;
+  --fontSub:"Advent Pro", sans-serif;
+}
+
+
+.RPGhost {
+  box-sizing: border-box;
+  width:550px;
+  margin:auto;
+  margin-top:30px;
+}
+
+.RPGhostR1 {
+  background:var(--Gradient1);
+  border-radius:20px;
+  border-right:3px solid var(--Colo2);
+  border-left:3px solid var(--Colo1);
+  height:80px;
+  margin-top:20px;
+}
+
+.ROGhostImg {
+  margin-left:40px;
+  
+}
+
+.RPGhostGif {
+  height:100px;
+  width:100px;
+  object-fit:cover;
+  object-position:center;
+  border-radius:5px;
+  border:2px solid var(--Colo1);
+  margin-top:-12px;
+  transition:1000ms;
+}
+
+.RPGhostR2 {
+  display:grid;
+  grid-auto-flow:column;
+  gap:20px;
+  margin-top:10px;
+}
+
+.RPGhostC1 {
+  text-align:center;
+  width:110px;
+}
+
+.RPGhostOOTD {
+  background:var(--Gradient1);
+  padding:5px;
+  border-radius:5px;
+  font-size:10px;
+  margin-top:20px;
+  margin-left:42px;
+  width:94px;
+  text-align:center;
+}
+
+.RPGhostOOTD a {
+  text-decoration:none;
+  color:var(--Wh);
+  font-weight:600;
+}
+
+.RPGhostFt1 {
+  background:var(--Colo1);
+  padding:5px;
+  border-radius:5px;
+  font-size:12px;
+  color:var(--Bl);
+  margin-bottom:5px;
+  margin-top:100px;
+}
+
+.RPGhostFt1 a {
+  text-decoration:none;
+  color:var(--Bl);
+  font-weight:600;
+}
+
+.RPGhostFt2 {
+  background:var(--Colo2);
+  padding:5px;
+  border-radius:5px;
+  font-size:12px;
+  color:var(--Wh);
+}
+
+.RPGhostFt2 a {
+  text-decoration:none;
+  color:var(--Wh);
+  font-weight:600;
+}
+
+.RPGhostTi {
+  text-align:center;
+  margin-bottom:10px;
+  font-size:24px;
+  font-weight:600;
+  font-family:var(--fontSub);
+}
+
+.RPGhostRP {
+  text-align:justify;
+}
+
+.RPGhost:hover .RPGhostGif {
+  transform: rotate(7deg);
+  transition:500ms;
+}
+
+
+
+.SignaNathie{
+  margin: auto;
+  width: 100px;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.SignaNathie a {
+  font-size: 8px;
+  padding: 5px;
+  padding-top: 15px;
+  text-align: center;
+  color: #ddd !important;
+  text-decoration: none !important;
+  margin: auto;
+  width: 100px;
+}
