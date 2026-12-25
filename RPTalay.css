@@ -17,7 +17,7 @@
 
 .RPTalayTi {
   background:linear-gradient(45deg, var(--Colo1), var(--Colo3), var(--Colo2));
-  padding:10px 60px 10px 10px;
+  padding:10px 80px 10px 10px;
   font-weight:600;
   border-radius:10px 0 0 10px;
   letter-spacing:2px;
@@ -25,6 +25,7 @@
   outline-offset:-5px;
   margin-right:-90px;
   font-family:var(--fs1);
+  font-size: 16px;
 }
 
 .RPTalayCi {
@@ -78,8 +79,8 @@ tw:hover {transition:0.5s;filter:blur(0);}
   background:linear-gradient(45deg, var(--Colo1), var(--Colo3), var(--Colo2));
   padding:5px 30px;
   border-radius:5px;
-  font-size:12px;
-  width:250px;
+  font-size:10px;
+  width:300px;
   margin-left:auto;
   margin-top:20px;
   text-align:center;
@@ -113,7 +114,6 @@ height:100px;
   margin-left:-17px;
 }
 
-.RPTI1 {background-image: url("https://64.media.tumblr.com/2f4b8321a3698434dc91a0f2952f8bce/e90baba90c11afa4-9f/s540x810/b7d7d13879df19ad0f4b344e3a6ace9c74fe8c1d.gifv");}
 
 bla {background:-webkit-linear-gradient(55deg, var(--Colo1), var(--Colo2));-webkit-background-clip:text;-webkit-text-fill-color:transparent;border-radius:4px;font-weight:bold;}
 
