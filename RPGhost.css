@@ -1,9 +1,5 @@
 :root {
-  --Colo1:#d3ad50;
-  --Colo2:#36476f;
   --Gradient1: linear-gradient(to left, var(--Colo1), var(--Colo2));
-  --Bl:#000;
-  --Wh:#fff;
   --fontSub:"Advent Pro", sans-serif;
 }
 
