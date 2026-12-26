@@ -1,5 +1,5 @@
 :root {
-  --Gradient1: linear-gradient(to left, var(--Co1), var(--Co2));
+  --Gra1: linear-gradient(to left, var(--Co1), var(--Co2));
   --fontS1:"Advent Pro", sans-serif;
 }
 
@@ -12,7 +12,7 @@
 }
 
 .RPGhostR1 {
-  background:var(--Gradient1);
+  background:var(--Gra1);
   border-radius:20px;
   border-right:3px solid var(--Co2);
   border-left:3px solid var(--Co1);
@@ -49,7 +49,7 @@
 }
 
 .RPGhostOOTD {
-  background:var(--Gradient1);
+  background:var(--Gra1);
   padding:5px;
   border-radius:5px;
   font-size:10px;
