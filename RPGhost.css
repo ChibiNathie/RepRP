@@ -1,5 +1,5 @@
 :root {
-  --Gradient1: linear-gradient(to left, var(--Colo1), var(--Colo2));
+  --Gradient1: linear-gradient(to left, var(--Co1), var(--Co2));
   --fontS1:"Advent Pro", sans-serif;
 }
 
